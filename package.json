@@ -1,6 +1,7 @@
 {
   "name": "react-app-first",
   "private": true,
+  "homepage": "https://github.com/kalibobah/movie-app",
   "version": "0.0.0",
   "type": "module",
   "scripts": {
